@@ -39,6 +39,7 @@ Data Structures and Algorithms practice repository containing topic-wise LeetCod
 | [0202-happy-number](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [2396-strictly-palindromic-number](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
+| [3894-traffic-signal-color](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -139,6 +140,7 @@ Data Structures and Algorithms practice repository containing topic-wise LeetCod
 | [0344-reverse-string](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3894-traffic-signal-color](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -200,4 +202,8 @@ Data Structures and Algorithms practice repository containing topic-wise LeetCod
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/rishivishwakarma123/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
